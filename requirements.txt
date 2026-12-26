@@ -1,6 +1,6 @@
 streamlit
 ccxt
 pandas
-ta
+pandas-ta
 requests
 yfinance
