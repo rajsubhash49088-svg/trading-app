@@ -1,7 +1,7 @@
 import time
 import ccxt
 import pandas as pd
-import pandas_ta as ta
+import ta
 import requests
 import streamlit as st
 import yfinance as yf
