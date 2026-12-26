@@ -1,10 +1,10 @@
 import time
-import 
+import ccxt
 # exchange = ccxt.binance()
 exchange = ccxt.kraken()
 
 import pandas as pd
-import ta
+import pandas_ta as ta
 import requests
 import streamlit as st
 import yfinance as yf
