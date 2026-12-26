@@ -1,5 +1,8 @@
 import time
-import ccxt
+import 
+# exchange = ccxt.binance()
+exchange = ccxt.kraken()
+
 import pandas as pd
 import ta
 import requests
